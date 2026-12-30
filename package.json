@@ -1,0 +1,58 @@
+{
+  "name": "cli-quick-reference",
+  "displayName": "CLI Quick Reference",
+  "description": "Git undo decision tree, gh CLI, pytest, regex, and shell command reference — right in the command palette, no tab-switching to look it up.",
+  "version": "0.1.0",
+  "publisher": "krischuang",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other", "Snippets", "Education"],
+  "keywords": ["git", "cheatsheet", "reference", "pytest", "regex", "cli", "gh"],
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/krischuang/vscode-cli-quick-reference"
+  },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "cliQuickReference.showGitUndo",
+        "title": "CLI Quick Reference: Git Undo Decision Tree"
+      },
+      {
+        "command": "cliQuickReference.showGhCli",
+        "title": "CLI Quick Reference: GitHub CLI (gh)"
+      },
+      {
+        "command": "cliQuickReference.showPytest",
+        "title": "CLI Quick Reference: pytest Patterns"
+      },
+      {
+        "command": "cliQuickReference.showRegex",
+        "title": "CLI Quick Reference: Regex Table"
+      },
+      {
+        "command": "cliQuickReference.showShell",
+        "title": "CLI Quick Reference: Shell One-Liners"
+      },
+      {
+        "command": "cliQuickReference.showAll",
+        "title": "CLI Quick Reference: Show All Topics"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
