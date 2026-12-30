@@ -124,7 +124,7 @@ export const UPSELL_HTML = `
 <hr style="margin-top:24px;border-color:var(--vscode-panel-border,#444);">
 <p style="font-size:12px;opacity:0.75;margin-top:16px;">
   This panel covers the free core of
-  <a href="https://kriskh.gumroad.com/l/glrrzp?utm_source=vscode_extension&utm_medium=extension&utm_campaign=quickref_panel">
+  <a href="https://gum.co/u/lgkhtjga">
   The CLI Developer's Quick-Reference Pack</a> — a 7-page PDF version of this same content, if you'd
   rather have it as a document too. No pressure either way; everything in this panel stays free and complete.
 </p>

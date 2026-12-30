@@ -1,6 +1,6 @@
 # License
 
-Copyright © 2026 the publisher. All rights reserved.
+Copyright © 2026 Kai-Hsiang Chuang. All rights reserved.
 
 This extension (code and reference content) may be used freely within VS Code as installed from
 the Marketplace. The source may not be repackaged or redistributed as a competing extension or

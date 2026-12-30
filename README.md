@@ -23,7 +23,7 @@ already working. Entirely free and complete — nothing in this extension is a l
 ## Full PDF version
 
 If you'd rather have this content (plus a few more sections) as a single document,
-[The CLI Developer's Quick-Reference Pack](https://kriskh.gumroad.com/l/glrrzp) is a one-time
+[The CLI Developer's Quick-Reference Pack](https://gum.co/u/lgkhtjga) is a one-time
 $19 PDF. Entirely optional — this extension stays free and complete either way.
 
 ## Feedback
